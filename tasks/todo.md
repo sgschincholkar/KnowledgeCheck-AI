@@ -27,7 +27,7 @@
 - Russian Doll drill-down activated: ✅
 - Voice audio (OpenAI TTS onyx): ✅ `has_audio: True` on all turns
 - UI renders correctly: ✅ desktop, tablet, mobile
-- GitHub push (no secrets): ✅ https://github.com/sgschincholkar/MockMLInterviewAgent
+- GitHub push (no secrets): ✅ https://github.com/sgschincholkar/KnowledgeCheck-AI
 
 ---
 

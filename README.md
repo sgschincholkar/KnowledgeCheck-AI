@@ -1,8 +1,8 @@
-# MockML Interview Agent
+# KnowledgeCheck AI
 
 ![Status](https://img.shields.io/badge/V1.1-Shipped-brightgreen) ![Stack](https://img.shields.io/badge/Stack-FastAPI%20%2B%20React-blue) ![LLM](https://img.shields.io/badge/LLM-GPT--5.4--mini-orange) ![Voice](https://img.shields.io/badge/Voice-ElevenLabs%20%2B%20OpenAI-purple) ![Auth](https://img.shields.io/badge/Auth-Supabase%20Magic%20Link-green) ![Analytics](https://img.shields.io/badge/Analytics-PostHog-orange)
 
-🚀 **Live Demo:** [https://mockml-interview-agent.vercel.app](https://mockml-interview-agent.vercel.app)
+🚀 **Live Demo:** [https://knowledgecheck-ai.vercel.app](https://knowledgecheck-ai.vercel.app)
 
 An industrial-grade, fully AI-powered mock interview system for Machine Learning Engineer candidates. Upload your résumé, go through a structured 5-phase technical interview conducted by an AI interviewer, and receive a detailed performance report with scores and hiring recommendation.
 
@@ -30,7 +30,7 @@ Most candidates walk into interviews underprepared for the depth and style of qu
 
 ## What It Does
 
-MockML Interview Agent simulates a complete ML Engineer interview in 5 phases:
+KnowledgeCheck AI simulates a complete ML Engineer interview in 5 phases:
 
 | Phase | Type | Description |
 |---|---|---|
@@ -308,8 +308,8 @@ MockAgenticEngineering/
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/sgschincholkar/MockMLInterviewAgent
-cd MockMLInterviewAgent
+git clone https://github.com/sgschincholkar/KnowledgeCheck-AI
+cd KnowledgeCheck-AI
 ```
 
 ### 2. Install dependencies

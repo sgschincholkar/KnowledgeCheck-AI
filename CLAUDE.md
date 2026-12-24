@@ -9,7 +9,7 @@ Project-specific instructions for Claude Code. These override global defaults.
 AI-powered mock interview system for ML Engineer candidates.
 - **V1**: Shipped 2026-04-15. Fully functional, running locally, pushed to GitHub.
 - **V1.1**: Shipped 2026-05-26. Production deploy + landing page + auth + analytics.
-- **Repo**: https://github.com/sgschincholkar/MockMLInterviewAgent
+- **Repo**: https://github.com/sgschincholkar/KnowledgeCheck-AI
 - **Stack**: FastAPI (Python 3.13) + React/Vite (TypeScript) + Supabase + OpenAI + ElevenLabs + PostHog
 
 ---
@@ -18,9 +18,9 @@ AI-powered mock interview system for ML Engineer candidates.
 
 | Service | URL |
 |---|---|
-| Frontend (prod) | https://mockml-interview-agent.vercel.app |
-| Backend (prod) | https://mockmlinterviewagent-production-c6c8.up.railway.app |
-| Health check | https://mockmlinterviewagent-production-c6c8.up.railway.app/health |
+| Frontend (prod) | https://knowledgecheck-ai.vercel.app |
+| Backend (prod) | https://knowledgecheck-ai-production.up.railway.app |
+| Health check | https://knowledgecheck-ai-production.up.railway.app/health |
 
 ---
 
@@ -52,12 +52,12 @@ ELEVENLABS_API_KEY=sk_...
 ELEVENLABS_VOICE_ID=UgBBYS2sOqTuMpoF3BR0
 SUPABASE_URL=https://jcbgllwakmiosojixfwp.supabase.co
 SUPABASE_ANON_KEY=eyJ...
-FRONTEND_ORIGIN=https://mockml-interview-agent.vercel.app
+FRONTEND_ORIGIN=https://knowledgecheck-ai.vercel.app
 ```
 
 ### Frontend (Vercel environment variables — set in dashboard)
 ```
-VITE_API_URL=https://mockmlinterviewagent-production-c6c8.up.railway.app
+VITE_API_URL=https://knowledgecheck-ai-production.up.railway.app
 VITE_SUPABASE_URL=https://jcbgllwakmiosojixfwp.supabase.co
 VITE_SUPABASE_ANON_KEY=eyJ...
 VITE_PUBLIC_POSTHOG_TOKEN=phc_...
@@ -121,8 +121,8 @@ backend/
 
 - Provider: Email OTP (magic link) — no password
 - Supabase project: `MockMLInterviewAgent` (jcbgllwakmiosojixfwp)
-- Site URL: `https://mockml-interview-agent.vercel.app`
-- Redirect URL: `https://mockml-interview-agent.vercel.app`
+- Site URL: `https://knowledgecheck-ai.vercel.app`
+- Redirect URL: `https://knowledgecheck-ai.vercel.app`
 - Email confirmations: **disabled** (magic link click = verification)
 - Custom SMTP: Resend (`smtp.resend.com`, port 465, user `resend`)
 - Sender name: `MockML Interview Agent`
