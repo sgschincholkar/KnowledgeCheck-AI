@@ -91,7 +91,7 @@ export default function AuthModal({ onClose }: Props) {
         ) : (
           <>
             <h2 style={{ fontSize: "1.3rem", fontWeight: 700, marginBottom: "0.4rem" }}>
-              Sign in to MockML
+              Sign in to KnowledgeCheck AI
             </h2>
             <p style={{ color: "var(--text-muted)", fontSize: "0.875rem", marginBottom: "1.5rem" }}>
               Enter your email — we'll send you a login link. No password needed.

@@ -129,7 +129,7 @@ export default function Interview({ sessionId, candidateName, firstMessage, onDo
       {/* Header */}
       <div style={styles.header}>
         <div>
-          <span style={styles.headerTitle}>MockML Interview</span>
+          <span style={styles.headerTitle}>KnowledgeCheck AI</span>
           <span style={styles.headerName}> — {candidateName}</span>
         </div>
         <div style={{ display: "flex", alignItems: "center", gap: "1rem" }}>

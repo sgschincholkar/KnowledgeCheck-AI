@@ -195,7 +195,7 @@ export default function LandingPage({ onAuth }: Props) {
         zIndex: 50,
       }}>
         <div style={{ fontWeight: 800, fontSize: "1.1rem", letterSpacing: "-0.01em" }}>
-          <span style={{ color: "var(--accent)" }}>Mock</span>ML Interview Agent
+          <span style={{ color: "var(--accent)" }}>Knowledge</span>Check AI
         </div>
         <button onClick={() => openAuth("nav")} style={{
           background: "var(--accent)",
@@ -337,7 +337,7 @@ export default function LandingPage({ onAuth }: Props) {
             </h2>
             <p style={{ color: "var(--text-muted)", fontSize: "0.95rem", lineHeight: 1.75, marginBottom: "1rem" }}>
               Most interviewers — and most AI tools — ask surface-level questions and move on.
-              MockML doesn't.
+              KnowledgeCheck AI doesn't.
             </p>
             <p style={{ color: "var(--text-muted)", fontSize: "0.95rem", lineHeight: 1.75, marginBottom: "1rem" }}>
               Like a real senior engineer, it keeps drilling deeper into every answer until
@@ -387,7 +387,7 @@ export default function LandingPage({ onAuth }: Props) {
                   marginBottom: "0.3rem",
                   textTransform: "uppercase",
                 }}>
-                  {turn.role === "interviewer" ? "MockML" : "You"}
+                  {turn.role === "interviewer" ? "KnowledgeCheck AI" : "You"}
                 </div>
                 <p style={{ fontSize: "0.85rem", lineHeight: 1.5 }}>{turn.text}</p>
               </div>
@@ -559,7 +559,7 @@ export default function LandingPage({ onAuth }: Props) {
         gap: "0.5rem",
       }}>
         <div style={{ fontWeight: 700, fontSize: "0.95rem" }}>
-          <span style={{ color: "var(--accent)" }}>Mock</span>ML Interview Agent
+          <span style={{ color: "var(--accent)" }}>Knowledge</span>Check AI
         </div>
         <div style={{ color: "var(--text-muted)", fontSize: "0.8rem" }}>
           © 2026 · Built for ML Engineers who want honest feedback

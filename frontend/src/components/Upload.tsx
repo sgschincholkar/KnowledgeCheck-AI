@@ -45,7 +45,7 @@ export default function Upload({ onSessionStarted, userBadge }: Props) {
         </div>
       )}
       <div style={styles.card}>
-        <h1 style={styles.title}>MockML Interview Agent</h1>
+        <h1 style={styles.title}>KnowledgeCheck AI</h1>
         <p style={styles.subtitle}>
           AI-powered mock interview for Machine Learning Engineer roles
         </p>
